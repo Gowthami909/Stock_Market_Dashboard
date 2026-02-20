@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Dashboard (No API)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>📈 Stock Dashboard</h1>
+
+  <input type="text" id="searchInput" placeholder="Search Ticker (e.g., AAPL)">
+
+  <div>
+    <button id="watchlistBtn">⭐</button>
+    <button id="portfolioBtn">💼</button>
+  </div>
+</header>
+
+<main>
+  <section id="stocksSection" class="grid"></section>
+
+  <section id="watchlistSection" class="hidden">
+    <h2>Watchlist</h2>
+    <div id="watchlistContainer" class="grid"></div>
+  </section>
+
+  <section id="portfolioSection" class="hidden">
+    <h2>Portfolio</h2>
+    <div id="portfolioContainer"></div>
+    <h3>Total Value: $<span id="portfolioValue">0</span></h3>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
